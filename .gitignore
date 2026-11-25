@@ -1,0 +1,15 @@
+# IDE & Editor files
+.vscode/
+.idea/
+.qodo/
+
+# OS specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Temporary / Build
+*.tmp
+*.log

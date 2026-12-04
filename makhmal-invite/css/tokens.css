@@ -1,0 +1,228 @@
+/* Makhmal theme tokens & mobile-only 430px column constraint */
+:root {
+  --ink: #FBEFE3;
+  --paper: #9A4749;
+  --accent: #E8C27A;
+  --accent2: #EBB9B2;
+  --gold: #E3B76A;
+  --night: #3A1418;
+
+  --script: "Great Vibes", "Noto Serif Gujarati", cursive;
+  --serif: "Cormorant Garamond", "Noto Serif Gujarati", Georgia, serif;
+  --deva: "Noto Serif Gujarati", "Cormorant Garamond", serif;
+  --gu: "Noto Serif Gujarati", "Cormorant Garamond", Georgia, serif;
+  --display: "Cinzel", "Noto Serif Gujarati", "Cormorant Garamond", serif;
+  --caps: "Cormorant Garamond", "Noto Serif Gujarati", serif;
+
+  --foil: linear-gradient(100deg, #fff8e6 0%, #eed19c 22%, #edd09e 38%, #fff8e6 55%, #edd09e 72%, #fff8e6 100%);
+  --foil-deep: linear-gradient(100deg, #5d4726 0%, #755b32 30%, #856f4e 48%, #795e34 66%, #5d4726 100%);
+
+  --paper-tex: url("../public/assets/paper.webp");
+  --arch: url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20140%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0.00%2062.00A18.07%2018.07%200%200%201%203.99%2041.12A17.63%2017.63%200%200%201%2017.73%2025.59A17.88%2017.88%200%200%201%2035.88%2014.95A17.48%2017.48%200%200%201%2050.00%200.00A17.48%2017.48%200%200%201%2064.12%2014.95A17.88%2017.88%200%200%201%2082.27%2025.59A17.63%2017.63%200%200%201%2096.01%2041.12A18.07%2018.07%200%200%201%20100.00%2062.00L100%20140L0%20140Z%22%2F%3E%3C%2Fsvg%3E");
+
+  --col: min(100vw, 430px);
+}
+
+body.dark[data-theme="makhmal"] {
+  --gold-deep: #f3dbaf;
+  --gold-text: #f3dbaf;
+  --accent-text: #f3dbac;
+  --ink-soft: #efdbd1;
+  --accent-fill: #866d45;
+  --gate-top: #965137;
+  --gate-bottom: #9b5336;
+  --gate-hi: #e3b76a;
+  --gate-cream: #fdfaf3;
+  --gate-lo: #6d552f;
+  --gate-ink: #3a1418;
+}
+
+#date .foil {
+  touch-action: none;
+}
+
+/* Desktop framed mobile shell: everything (gate, hero, scroll content, controls) stays inside a 9:16 rounded frame */
+.phone-shell {
+  width: 100%;
+  min-height: 100svh;
+  position: relative;
+}
+
+@media (min-width: 560px) {
+  body {
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #220b0e;
+  }
+
+  .backdrop {
+    background: #220b0e;
+  }
+
+  .phone-shell {
+    width: 412px;
+    height: 732px;
+    min-height: 0;
+    flex: 0 0 auto;
+    border-radius: 16px;
+    overflow: hidden;
+    transform: scale(var(--shell-scale, 1));
+    transform-origin: center center;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.3);
+  }
+
+  .phone-shell .gate {
+    position: absolute;
+    inset: 0;
+  }
+
+  .phone-shell .col {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    margin: 0;
+  }
+
+  .phone-shell .ks-hero {
+    height: 732px;
+    min-height: 732px;
+  }
+
+  .phone-shell .controls {
+    position: absolute;
+    right: 14px;
+    bottom: 16px;
+  }
+
+  .phone-shell .details-paper {
+    min-height: 100%;
+  }
+}
+
+/* Hide scrollbars while keeping scroll functional */
+html,
+body,
+.phone-shell .col,
+.photos {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+.phone-shell .col::-webkit-scrollbar,
+.photos::-webkit-scrollbar {
+  display: none;
+}
+
+/* Gujarati typography: generous line-height, no letter-spacing/uppercase distortion, safe wrapping */
+:lang(gu) {
+  font-family: var(--gu);
+  line-height: 1.7;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+h1:lang(gu),
+h2:lang(gu),
+h3:lang(gu),
+.h:lang(gu) {
+  font-family: var(--gu);
+  font-weight: 600;
+  font-size: clamp(26px, 7.2vw, 34px);
+  line-height: 1.6;
+  text-wrap: balance;
+}
+
+.greet:lang(gu) {
+  font: 600 clamp(24px, 6.8vw, 30px)/1.55 var(--gu);
+}
+
+.greet:lang(gu) small {
+  font: 500 13.5px/1.6 var(--gu);
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.hint:lang(gu) {
+  font: 500 15.5px/1.6 var(--gu);
+}
+
+.ks-pre:lang(gu) {
+  font: 500 max(11px, calc(4.8cqw * var(--k)))/1.55 var(--gu);
+}
+
+.ks-name:lang(gu) {
+  font: 600 calc(10.5cqw * var(--k))/1.5 var(--gu);
+  padding: 0.12em 0.18em 0.22em;
+  margin: -0.1em 0 !important;
+}
+
+.ks-amp:lang(gu) {
+  font: 500 calc(7.5cqw * var(--k))/1.3 var(--serif);
+}
+
+.ks-date:lang(gu) {
+  font: 600 max(12px, calc(5cqw * var(--k)))/1.6 var(--gu);
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.down:lang(gu) {
+  font: 500 15px/1.6 var(--gu);
+}
+
+.inv .name:lang(gu) {
+  font: 600 clamp(26px, 7.4vw, 34px)/1.55 var(--gu) !important;
+  margin: 4px 0 !important;
+}
+
+.inv .with:lang(gu),
+.inv .inv-lede:lang(gu),
+.inv .parents:lang(gu),
+.inv .inv-when:lang(gu),
+.inv .inv-place:lang(gu),
+.inv .caps:lang(gu) {
+  line-height: 1.7;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.caps:lang(gu),
+.btn:lang(gu),
+.textbtn:lang(gu),
+.pill-btn:lang(gu),
+.stat-card span:lang(gu),
+.gc-counts div span:lang(gu) {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  line-height: 1.6;
+}
+
+.foil .val:lang(gu) {
+  font-family: var(--gu);
+  line-height: 1.4;
+}
+
+.foil .val.word:lang(gu) {
+  font-size: clamp(16px, 4.6vw, 20px);
+}
+
+.so-names:lang(gu) {
+  font: 600 28px/1.55 var(--gu);
+}
+
+.om:lang(gu) {
+  font-size: 13px;
+  padding: 6px 20px 0;
+  line-height: 1.7;
+  text-wrap: balance;
+}

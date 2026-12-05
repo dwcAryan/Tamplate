@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#3A1418">
-  <title>Bride &amp; Groom, 14 February 2027</title>
-  <meta name="description" content="An invitation to the wedding of Bride &amp; Groom, 14 February 2027.">
+  <title>Disha &amp; Aatur, 12 February 2027</title>
+  <meta name="description" content="An invitation to the wedding of Disha &amp; Aatur, 12 February 2027.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23f3ebdc' stroke='%23a9853f' stroke-width='2'/%3E%3Cpath d='M16 9l4 7-4 7-4-7z' fill='%23a9853f'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,12 +35,12 @@
         <div class="ks-words ink-light ks-legible ks-later" id="gateWords" style="left: 12%; top: 5.5%; width: 76%; height: 22%; --k: 1;">
           <p class="ks-pre" data-i18n="welcome">Welcome to the wedding of</p>
           <div class="ks-names">
-            <p class="ks-name" data-i18n="her">Bride</p>
+            <p class="ks-name" data-i18n="her">Disha</p>
             <p class="ks-amp" data-i18n="amp">&amp;</p>
-            <p class="ks-name" data-i18n="him">Groom</p>
+            <p class="ks-name" data-i18n="him">Aatur</p>
           </div>
           <span class="ks-rule"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></span>
-          <p class="ks-date" data-i18n="city">City Name</p>
+          <p class="ks-date" data-i18n="city">Dwarka</p>
         </div>
         <div class="ks-mark" id="ksMark" aria-hidden="true" style="left: 40.5%; top: 47%; width: 18%; height: 10.4%;"></div>
       </div>
@@ -62,17 +62,17 @@
           <div class="ks-mirror top" aria-hidden="true" style="background-image: url('./public/assets/opening-v4-first-s2.webp');"></div>
           <div class="ks-mirror bottom" aria-hidden="true" style="background-image: url('./public/assets/opening-v4-first-s2.webp');"></div>
           <div class="ks-box" id="ksBox">
-            <img class="ks-art" src="./public/assets/opening-v4-end-s.webp" alt="Royal floral archway framing Tanya and Vikram's invitation" decoding="async">
+            <img class="ks-art" src="./public/assets/opening-v4-end-s.webp" alt="Royal floral archway framing Disha and Aatur's invitation" decoding="async">
             <div class="ks-glints" id="ksGlints" aria-hidden="true"></div>
             <div class="ks-words ink-light ks-legible" id="heroWordsBox" style="left: 12%; top: 5.5%; width: 76%; height: 22%; --k: 0.749;">
               <p class="ks-pre" data-i18n="welcome">Welcome to the wedding of</p>
               <div class="ks-names">
-                <p class="ks-name" data-i18n="her">Bride</p>
+                <p class="ks-name" data-i18n="her">Disha</p>
                 <p class="ks-amp" data-i18n="amp">&amp;</p>
-                <p class="ks-name" data-i18n="him">Groom</p>
+                <p class="ks-name" data-i18n="him">Aatur</p>
               </div>
               <span class="ks-rule"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></span>
-              <p class="ks-date" data-i18n="city">City Name</p>
+              <p class="ks-date" data-i18n="city">Dwarka</p>
             </div>
           </div>
         </div>
@@ -93,8 +93,8 @@
         <div class="date-group">
           <div class="cards">
             <div class="card">
-              <button class="foil" type="button" data-i="0" data-g="0" data-unit="Day" data-v="14" aria-label="Scratch to reveal the day">
-                <span class="val" aria-hidden="true" data-i18n="dayVal">14</span>
+              <button class="foil" type="button" data-i="0" data-g="0" data-unit="Day" data-v="12" aria-label="Scratch to reveal the day">
+                <span class="val" aria-hidden="true" data-i18n="dayVal">12</span>
                 <canvas aria-hidden="true" width="214" height="256"></canvas>
               </button>
               <span class="caps" data-i18n="dayUnit">Day</span>
@@ -116,8 +116,8 @@
           </div>
           <div class="when-wrap hide" id="whenLine" data-g="0">
             <p class="when-line">
-              <span data-i18n="whenTime">Sunday, at 7:00 pm</span><br>
-              <span class="soft" data-i18n="whenPlace">Ceremony venue &amp; dinner details</span><br>
+              <span data-i18n="whenTime">Friday, at 6:00 pm (Hastmelap)</span><br>
+              <span class="soft" data-i18n="whenPlace">Leuva Patelwadi Samaj, Dwarka</span><br>
               <button class="textbtn" type="button" data-cal="2" data-i18n="addCal">Add to calendar</button>
             </p>
           </div>
@@ -138,16 +138,16 @@
             <img class="inv-logo" src="./public/assets/logo.png" alt="Monogram seal" decoding="async">
             <div class="sec-orn small"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
             <div class="inv">
-              <p class="inv-lede" data-i18n="invLede">With the blessings of our elders, you are invited to the wedding of</p>
-              <p class="name" style="font-size: 50.697px;" data-i18n="herFull">Bride Name</p>
+              <p class="inv-lede" data-i18n="invLede">With the blessings of Kuldevi Shri Harsiddhi Mata &amp; our elders, you are invited to the wedding of</p>
+              <p class="name" style="font-size: 50.697px;" data-i18n="herFull">Chi. Sau. Kan. Disha</p>
               <p class="caps inv-of-k" style="margin-top:4px;max-width:none" data-i18n="daughterOf">Daughter of</p>
-              <p class="parents" data-i18n="herParents">Bride's Mother &amp; Father Name</p>
+              <p class="parents" data-i18n="herParents">Late Kanakben &amp; Shri Bhaskarbhai Ratilal Trivedi (Gandhinagar)</p>
               <p class="with" data-i18n="withWord">with</p>
-              <p class="name" style="font-size: 50.697px;" data-i18n="himFull">Groom Name</p>
+              <p class="name" style="font-size: 50.697px;" data-i18n="himFull">Chi. Aatur</p>
               <p class="caps inv-of-k" style="margin-top:4px;max-width:none" data-i18n="sonOf">Son of</p>
-              <p class="parents" data-i18n="himParents">Groom's Mother &amp; Father Name</p>
-              <p class="inv-when" data-i18n="invWhen">Sunday, 14 February 2027</p>
-              <p class="inv-place" data-i18n="invPlace">Venue Name, City</p>
+              <p class="parents" data-i18n="himParents">A. Sau. Alkaben &amp; Shri Bharatkumar Vrujlal Trivedi</p>
+              <p class="inv-when" data-i18n="invWhen">Friday, 12 February 2027 · Maha Sud Chhath</p>
+              <p class="inv-place" data-i18n="invPlace">Leuva Patelwadi Samaj, Dwarka</p>
             </div>
           </div>
         </div>
@@ -213,32 +213,32 @@
         <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
         <div class="timeline">
           <article class="tl" style="--mood:#dbe2b0">
-            <img class="art reveal" src="./public/assets/fn-mehendi.webp" alt="Event 1 illustration" loading="lazy" decoding="async">
+            <img class="art reveal" src="./public/assets/fn-mehendi.webp" alt="Swaruchi Bhojan and Mandap Muhurat illustration" loading="lazy" decoding="async">
             <div class="txt reveal">
-              <span class="caps" data-i18n="ev0Date">Fri, 12 Feb</span>
-              <span class="time" data-i18n="ev0Time">5:00 pm</span>
-              <span class="nm"><span data-i18n="ev0Name">Event 1</span></span>
-              <span class="place" data-i18n="ev0Place">Event 1 location</span>
+              <span class="caps" data-i18n="ev0Date">Thu, 11 Feb</span>
+              <span class="time" data-i18n="ev0Time">12:00 pm – 5:30 pm</span>
+              <span class="nm"><span data-i18n="ev0Name">Swaruchi Bhojan &amp; Mandap Muhurat</span></span>
+              <span class="place" data-i18n="ev0Place">Swaruchi Bhojan (12 pm), Ganesh Sthapan (3 pm), Mandap &amp; Grah Shanti (3:30 pm) · Leuva Patel Samajwadi, Dwarka</span>
               <button class="textbtn" type="button" data-cal="0" data-i18n="addCal">Add to calendar</button>
             </div>
           </article>
           <article class="tl" style="--mood:#f4d6e4">
-            <img class="art reveal" src="./public/assets/fn-sangeet.webp" alt="Event 2 illustration" loading="lazy" decoding="async">
+            <img class="art reveal" src="./public/assets/fn-sangeet.webp" alt="Pithi, Sangeet and DJ illustration" loading="lazy" decoding="async">
             <div class="txt reveal">
-              <span class="caps" data-i18n="ev1Date">Sat, 13 Feb</span>
-              <span class="time" data-i18n="ev1Time">7:30 pm</span>
-              <span class="nm"><span data-i18n="ev1Name">Event 2</span></span>
-              <span class="place" data-i18n="ev1Place">Event 2 location</span>
+              <span class="caps" data-i18n="ev1Date">Thu, 11 Feb</span>
+              <span class="time" data-i18n="ev1Time">5:30 pm onwards</span>
+              <span class="nm"><span data-i18n="ev1Name">Pithi, Sangeet &amp; DJ</span></span>
+              <span class="place" data-i18n="ev1Place">Pithi (5:30 pm) &amp; Sangeet - DJ (8 pm) · Leuva Patel Samajwadi, Dwarka</span>
               <button class="textbtn" type="button" data-cal="1" data-i18n="addCal">Add to calendar</button>
             </div>
           </article>
           <article class="tl" style="--mood:#f9d7c6">
-            <img class="art reveal" src="./public/assets/fn-wedding.webp" alt="Event 3 illustration" loading="lazy" decoding="async">
+            <img class="art reveal" src="./public/assets/fn-wedding.webp" alt="Samaiyu and Hastmelap illustration" loading="lazy" decoding="async">
             <div class="txt reveal">
-              <span class="caps" data-i18n="ev2Date">Sun, 14 Feb</span>
-              <span class="time" data-i18n="ev2Time">7:00 pm</span>
-              <span class="nm"><span data-i18n="ev2Name">Wedding</span></span>
-              <span class="place" data-i18n="ev2Place">Ceremony venue &amp; dinner details</span>
+              <span class="caps" data-i18n="ev2Date">Fri, 12 Feb</span>
+              <span class="time" data-i18n="ev2Time">3:00 pm &amp; 6:00 pm</span>
+              <span class="nm"><span data-i18n="ev2Name">Samaiyu &amp; Hastmelap</span></span>
+              <span class="place" data-i18n="ev2Place">Samaiyu (3 pm) &amp; Hastmelap (6 pm) · Leuva Patelwadi Samaj, Dwarka</span>
               <button class="textbtn" type="button" data-cal="2" data-i18n="addCal">Add to calendar</button>
             </div>
           </article>
@@ -258,21 +258,21 @@
           <span class="colon" aria-hidden="true">:</span>
           <div class="u"><b id="cdSecs">00</b><span data-i18n="cdSecs">Seconds</span></div>
         </div>
-        <p class="count-to reveal" id="countTo" data-i18n="countTo">until the celebration begins, on Friday, 12 February</p>
+        <p class="count-to reveal" id="countTo" data-i18n="countTo">until the celebration begins, on Thursday, 11 February</p>
       </section>
 
       <!-- 7. Location -->
       <section class="sec" id="venue">
         <h2 class="h reveal" data-i18n="venueTitle">Location</h2>
         <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
-        <p class="city reveal" data-i18n="city">City Name</p>
-        <p class="venue-name reveal" data-i18n="venueName">Venue Name</p>
-        <p class="venue-addr reveal" data-i18n="venueAddr">Street Address, City, State</p>
+        <p class="city reveal" data-i18n="city">Dwarka</p>
+        <p class="venue-name reveal" data-i18n="venueName">Leuva Patel Samajwadi</p>
+        <p class="venue-addr reveal" data-i18n="venueAddr">Leuva Patelwadi Samaj, Dwarka, Gujarat</p>
         <img class="venue-art reveal" src="./public/assets/venue.webp" alt="Venue illustration" loading="lazy" decoding="async">
         <div class="map reveal" id="mapBox">
           <button class="map-load" type="button" id="mapLoadBtn" data-i18n="showMap">Show the map</button>
         </div>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jaipur" target="_blank" rel="noopener" data-i18n="openMaps">Open in Google Maps</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Leuva+Patel+Samajwadi+Dwarka+Gujarat" target="_blank" rel="noopener" data-i18n="openMaps">Open in Google Maps</a>
       </section>
 
       <!-- 8. Getting There & Stay -->
@@ -280,8 +280,8 @@
         <h2 class="h reveal" data-i18n="travelTitle">Getting there</h2>
         <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
         <ul class="travel">
-          <li class="reveal" data-i18n="travel0">Nearest airport details and pickup information for guests.</li>
-          <li class="reveal" data-i18n="travel1">Nearest railway station or highway travel details.</li>
+          <li class="reveal" data-i18n="travel0">Residence: A-401, Pratham Residency, Ahmedabad 380015.</li>
+          <li class="reveal" data-i18n="travel1">Contact: +91 98790 02889.</li>
         </ul>
         <h3 class="h3 reveal" data-i18n="stayTitle">Where to stay</h3>
         <ul class="travel">
@@ -300,17 +300,17 @@
         <img class="dress-art reveal" src="./public/assets/dress.webp" alt="Wedding attire illustration" loading="lazy" decoding="async">
         <div class="dress-list">
           <div class="dress reveal">
-            <span class="nm"><span data-i18n="ev0Name">Event 1</span></span>
+            <span class="nm"><span data-i18n="ev0Name">Swaruchi Bhojan &amp; Mandap Muhurat</span></span>
             <span class="dots" aria-hidden="true"><i style="background:#4f7a3a"></i><i style="background:#e9a3a8"></i><i style="background:#f4e3c3"></i></span>
-            <p data-i18n="dress0">Attire &amp; colour palette hint for Event 1</p>
+            <p data-i18n="dress0">Attire &amp; colour palette hint for Swaruchi Bhojan &amp; Mandap</p>
           </div>
           <div class="dress reveal">
-            <span class="nm"><span data-i18n="ev1Name">Event 2</span></span>
+            <span class="nm"><span data-i18n="ev1Name">Pithi, Sangeet &amp; DJ</span></span>
             <span class="dots" aria-hidden="true"><i style="background:#3b2a6b"></i><i style="background:#a3122f"></i><i style="background:#c9a24a"></i></span>
-            <p data-i18n="dress1">Attire &amp; colour palette hint for Event 2</p>
+            <p data-i18n="dress1">Attire &amp; colour palette hint for Pithi, Sangeet &amp; DJ</p>
           </div>
           <div class="dress reveal">
-            <span class="nm"><span data-i18n="ev2Name">Wedding</span></span>
+            <span class="nm"><span data-i18n="ev2Name">Samaiyu &amp; Hastmelap</span></span>
             <span class="dots" aria-hidden="true"><i style="background:#a3122f"></i><i style="background:#e88b1e"></i><i style="background:#f6ecd6"></i></span>
             <p data-i18n="dress2">Traditional attire, in any colour you love</p>
           </div>
@@ -324,21 +324,21 @@
         <div class="fam-tree">
           <div class="fam reveal">
             <p class="caps" data-i18n="famBlessings">With the blessings of</p>
-            <p class="fam-name" data-i18n="famB0">Grandparents / Elders Names (Bride's Side)</p>
-            <p class="fam-name" data-i18n="famB1">Grandparents / Elders Names (Groom's Side)</p>
+            <p class="fam-name" data-i18n="famB0">Late Vrujlal Bechardas Trivedi &amp; Late Manglaben Vrujlal Trivedi</p>
+            <p class="fam-name" data-i18n="famB1">Late Kanakben &amp; Shri Bhaskarbhai Ratilal Trivedi (Gandhinagar)</p>
           </div>
           <div class="fam reveal">
             <p class="caps" data-i18n="famDarshan">Eager to see you</p>
-            <p class="fam-name" data-i18n="famD0">Bride's Family Name, City</p>
-            <p class="fam-name" data-i18n="famD1">Groom's Family Name, City</p>
+            <p class="fam-name" data-i18n="famD0">Shri Bharatkumar Vrujlal Trivedi &amp; Smt. Alkaben Bharatkumar Trivedi</p>
+            <p class="fam-name" data-i18n="famD1">A-401, Pratham Residency, Ahmedabad 380015 · +91 98790 02889</p>
           </div>
           <div class="fam reveal">
             <p class="caps" data-i18n="famWelcome">Waiting to welcome you</p>
-            <p class="fam-name" data-i18n="famW0">Siblings &amp; Cousins Names</p>
+            <p class="fam-name" data-i18n="famW0">Mansi Bharatbhai Trivedi, Palav Amit Herma, Amit Gulabbhai Herma</p>
           </div>
           <div class="fam reveal kids">
             <p class="caps" data-i18n="famKidsCap">Don't you dare miss it</p>
-            <p class="kids-line" data-i18n="famKidsLine">Little ones' names say: you must come to the wedding!</p>
+            <p class="kids-line" data-i18n="famKidsLine">Hriyansh &amp; Aaradhya Amit Herma say: you must come to the wedding!</p>
           </div>
         </div>
       </section>
@@ -374,35 +374,35 @@
       <section class="sec" id="rsvp">
         <h2 class="h reveal" data-i18n="rsvpTitle">Will you join us?</h2>
         <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
-        <p class="lede reveal" data-i18n="rsvpLede">Please let us know how many of you are coming to each function, by 20 January.</p>
+        <p class="lede reveal" data-i18n="rsvpLede">Please let us know how many of you are coming to each function.</p>
         <form class="rsvp" id="rsvpForm" novalidate>
           <div class="rsvp-done" id="rsvpDone" aria-live="polite"></div>
           <label class="field-label" for="rsvpFamily" data-i18n="rsvpNameLabel">Your name</label>
-          <input class="field" id="rsvpFamily" name="family" autocomplete="name" placeholder="e.g. Guest Name" value="" aria-describedby="rsvpNeed">
+          <input class="field" id="rsvpFamily" name="family" autocomplete="name" placeholder="e.g. Amit Herma" value="" aria-describedby="rsvpNeed">
           <p class="rsvp-need" id="rsvpNeed" hidden data-i18n="rsvpNeed">Add your name, so they know who's coming.</p>
           <div class="rows">
             <div class="row">
-              <span class="row-name"><b data-i18n="ev0Name">Event 1</b><span data-i18n="ev0Date">Fri, 12 Feb</span></span>
+              <span class="row-name"><b data-i18n="ev0Name">Swaruchi Bhojan &amp; Mandap Muhurat</b><span data-i18n="ev0Date">Thu, 11 Feb</span></span>
               <span class="stepper">
-                <button class="step" type="button" data-step="-1" data-row="0" aria-label="One fewer for Event 1"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+                <button class="step" type="button" data-step="-1" data-row="0" aria-label="One fewer for Swaruchi Bhojan &amp; Mandap Muhurat"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
                 <output id="cnt0" aria-live="polite">1</output>
-                <button class="step" type="button" data-step="1" data-row="0" aria-label="One more for Event 1"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+                <button class="step" type="button" data-step="1" data-row="0" aria-label="One more for Swaruchi Bhojan &amp; Mandap Muhurat"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
               </span>
             </div>
             <div class="row">
-              <span class="row-name"><b data-i18n="ev1Name">Event 2</b><span data-i18n="ev1Date">Sat, 13 Feb</span></span>
+              <span class="row-name"><b data-i18n="ev1Name">Pithi, Sangeet &amp; DJ</b><span data-i18n="ev1Date">Thu, 11 Feb</span></span>
               <span class="stepper">
-                <button class="step" type="button" data-step="-1" data-row="1" aria-label="One fewer for Event 2"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+                <button class="step" type="button" data-step="-1" data-row="1" aria-label="One fewer for Pithi, Sangeet &amp; DJ"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
                 <output id="cnt1" aria-live="polite">1</output>
-                <button class="step" type="button" data-step="1" data-row="1" aria-label="One more for Event 2"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+                <button class="step" type="button" data-step="1" data-row="1" aria-label="One more for Pithi, Sangeet &amp; DJ"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
               </span>
             </div>
             <div class="row">
-              <span class="row-name"><b data-i18n="ev2Name">Wedding</b><span data-i18n="ev2Date">Sun, 14 Feb</span></span>
+              <span class="row-name"><b data-i18n="ev2Name">Samaiyu &amp; Hastmelap</b><span data-i18n="ev2Date">Fri, 12 Feb</span></span>
               <span class="stepper">
-                <button class="step" type="button" data-step="-1" data-row="2" aria-label="One fewer for Wedding"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+                <button class="step" type="button" data-step="-1" data-row="2" aria-label="One fewer for Samaiyu &amp; Hastmelap"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
                 <output id="cnt2" aria-live="polite">1</output>
-                <button class="step" type="button" data-step="1" data-row="2" aria-label="One more for Wedding"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+                <button class="step" type="button" data-step="1" data-row="2" aria-label="One more for Samaiyu &amp; Hastmelap"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
               </span>
             </div>
           </div>
@@ -416,9 +416,9 @@
       <!-- Signoff Footer -->
       <footer class="signoff">
         <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
-        <p class="so-text"><span data-i18n="signoff">With love, Both Families</span></p>
+        <p class="so-text"><span data-i18n="signoff">With love, Trivedi Family</span></p>
         <img class="so-logo" src="./public/assets/logo.png" alt="Couple monogram" loading="lazy" decoding="async">
-        <p class="so-names"><span data-i18n="her">Bride</span> <span class="so-amp">&amp;</span> <span data-i18n="him">Groom</span></p>
+        <p class="so-names"><span data-i18n="her">Disha</span> <span class="so-amp">&amp;</span> <span data-i18n="him">Aatur</span></p>
         <a class="made" href="./details.php">
           <span>View RSVP Details</span>
         </a>
@@ -428,7 +428,6 @@
 
   <!-- Floating Controls -->
   <div class="controls" id="controls">
-    <button class="lang" id="langBtn" type="button" aria-label="Switch language" lang="hi">हिं</button>
     <button class="sound" id="soundBtn" type="button" aria-pressed="false" aria-label="Play music">
       <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"></path></svg>
       <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 5.5h3v13h-3zM13.5 5.5h3v13h-3z" fill="currentColor"></path></svg>

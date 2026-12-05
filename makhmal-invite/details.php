@@ -26,7 +26,7 @@ foreach ($rsvps as $row) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#3A1418">
-  <title>RSVP Details — Bride &amp; Groom</title>
+  <title>RSVP Details — Disha &amp; Aatur</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23f3ebdc' stroke='%23a9853f' stroke-width='2'/%3E%3Cpath d='M16 9l4 7-4 7-4-7z' fill='%23a9853f'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -183,7 +183,7 @@ foreach ($rsvps as $row) {
       <header class="details-head">
         <h1 class="h">Guest RSVPs</h1>
         <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
-        <p class="details-sub">Bride &amp; Groom · 14 February 2027</p>
+        <p class="details-sub">Disha &amp; Aatur · 12 February 2027</p>
         <div class="details-nav">
           <a class="pill-btn" href="./index.php">← Back to Invitation</a>
           <button class="pill-btn" type="button" id="refreshBtn">Refresh</button>
@@ -193,9 +193,9 @@ foreach ($rsvps as $row) {
 
       <section class="stats-grid" aria-label="RSVP Totals">
         <div class="stat-card"><b id="statResponses"><?= $totalResponses ?></b><span>Responses</span></div>
-        <div class="stat-card"><b id="statMehendi"><?= $sumMehendi ?></b><span>Event 1</span></div>
-        <div class="stat-card"><b id="statSangeet"><?= $sumSangeet ?></b><span>Event 2</span></div>
-        <div class="stat-card"><b id="statWedding"><?= $sumWedding ?></b><span>Wedding</span></div>
+        <div class="stat-card"><b id="statMehendi"><?= $sumMehendi ?></b><span>Swaruchi Bhojan &amp; Mandap</span></div>
+        <div class="stat-card"><b id="statSangeet"><?= $sumSangeet ?></b><span>Pithi, Sangeet &amp; DJ</span></div>
+        <div class="stat-card"><b id="statWedding"><?= $sumWedding ?></b><span>Samaiyu &amp; Hastmelap</span></div>
       </section>
 
       <input class="field search-bar" id="searchInput" type="search" placeholder="Search guest or family name..." aria-label="Search guest or family name">
@@ -223,9 +223,9 @@ foreach ($rsvps as $row) {
                 <button class="del-btn" type="button" data-delete-id="<?= $id ?>">Remove</button>
               </div>
               <div class="gc-counts">
-                <div><b><?= $m ?></b><span>Event 1</span></div>
-                <div><b><?= $s ?></b><span>Event 2</span></div>
-                <div><b><?= $w ?></b><span>Wedding</span></div>
+                <div><b><?= $m ?></b><span>Swaruchi Bhojan &amp; Mandap</span></div>
+                <div><b><?= $s ?></b><span>Pithi, Sangeet &amp; DJ</span></div>
+                <div><b><?= $w ?></b><span>Samaiyu &amp; Hastmelap</span></div>
               </div>
             </article>
           <?php endforeach; ?>
@@ -294,9 +294,9 @@ foreach ($rsvps as $row) {
               <button class="del-btn" type="button" data-delete-id="${esc(r.id)}">Remove</button>
             </div>
             <div class="gc-counts">
-              <div><b>${Number(r.mehendi || 0)}</b><span>Event 1</span></div>
-              <div><b>${Number(r.sangeet || 0)}</b><span>Event 2</span></div>
-              <div><b>${Number(r.wedding || 0)}</b><span>Wedding</span></div>
+              <div><b>${Number(r.mehendi || 0)}</b><span>Swaruchi Bhojan &amp; Mandap</span></div>
+              <div><b>${Number(r.sangeet || 0)}</b><span>Pithi, Sangeet &amp; DJ</span></div>
+              <div><b>${Number(r.wedding || 0)}</b><span>Samaiyu &amp; Hastmelap</span></div>
             </div>
           </article>`
         )
@@ -334,7 +334,7 @@ foreach ($rsvps as $row) {
     });
 
     document.getElementById("exportCsvBtn").addEventListener("click", () => {
-      const header = ["Name", "Event 1", "Event 2", "Wedding", "Total", "Language", "Submitted At"];
+      const header = ["Name", "Swaruchi Bhojan & Mandap", "Pithi, Sangeet & DJ", "Samaiyu & Hastmelap", "Total", "Language", "Submitted At"];
       const rows = currentRsvps.map((r) => [
         `"${String(r.name || "").replace(/"/g, '""')}"`,
         r.mehendi ?? 0,

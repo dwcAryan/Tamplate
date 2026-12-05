@@ -23,9 +23,9 @@ function initReveal() {
   els.forEach((el) => io.observe(el));
 }
 
-// 2. Live Countdown to Mehendi (2027-02-12T17:00:00+05:30)
+// 2. Live Countdown to Celebrations (2027-02-11T12:00:00+05:30)
 function initCountdown() {
-  const target = new Date("2027-02-12T17:00:00+05:30").getTime();
+  const target = new Date("2027-02-11T12:00:00+05:30").getTime();
   const dEl = document.getElementById("cdDays");
   const hEl = document.getElementById("cdHours");
   const mEl = document.getElementById("cdMins");
@@ -64,12 +64,12 @@ function initCalendarButtons(getLang) {
       const ev = EVENTS[idx];
       if (!ev) return;
       const lang = getLang();
-      const summary = `${ev.name[lang]} — Bride & Groom`;
+      const summary = `${ev.name[lang]} — Disha & Aatur`;
       const location = ev.place[lang];
       const ics = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
-        "PRODID:-//Bride & Groom//Wedding Invite//EN",
+        "PRODID:-//Disha & Aatur//Wedding Invite//EN",
         "BEGIN:VEVENT",
         `UID:${ev.id}-2027@weddinginvite`,
         `DTSTAMP:${toICSDate(new Date().toISOString())}`,
@@ -102,7 +102,7 @@ function initEmbeds(pauseMusic) {
     mapBtn.addEventListener("click", () => {
       mapBox.classList.add("loaded");
       mapBox.innerHTML =
-        '<iframe title="The Rose Haveli, Jaipur" src="https://maps.google.com/maps?q=Amer+Road,+Jaipur&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>';
+        '<iframe title="Leuva Patel Samajwadi, Dwarka" src="https://maps.google.com/maps?q=Leuva+Patel+Samajwadi,+Dwarka,+Gujarat&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>';
     });
   }
 

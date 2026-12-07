@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0A0F26">
+  <title>Tanya &amp; Vikram, 14 February 2027</title>
+  <meta name="description" content="An invitation to the wedding of Tanya &amp; Vikram, 14 February 2027, Ayodhya.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23f3ebdc' stroke='%23a9853f' stroke-width='2'/%3E%3Cpath d='M16 9l4 7-4 7-4-7z' fill='%23a9853f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/opening.css">
+  <link rel="stylesheet" href="./css/sections.css">
+  <link rel="stylesheet" href="./css/deepotsav.css">
+</head>
+<body class="layout-keepsake dark sealed" data-theme="ayodhya">
+  <a class="skip" href="#invitation" id="skip" data-i18n="skip">Skip the opening and read the invitation</a>
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <div class="phone-frame" id="phoneFrame">
+    <!-- 1. Opening Gate -->
+    <div class="gate" id="gate" data-edge="1">
+      <div class="gate-fill" aria-hidden="true"></div>
+      <div class="gate-mirror bottom" id="gateMirrorBot" aria-hidden="true" data-bg="url('./public/assets/closed.webp')"></div>
+      <div class="gate-mirror top" id="gateMirrorTop" aria-hidden="true" data-bg="url('./public/assets/closed.webp')"></div>
+
+      <p class="greet tone-dark" id="greet" lang="en">
+        <span data-i18n="greetTitle">You're invited</span>
+        <small data-i18n="greetSub">to a wedding in Ayodhya</small>
+      </p>
+
+      <div class="stage" id="stage">
+        <div class="op-frame op-film op-keepsake" id="gateFrame" role="button" tabindex="0" aria-label="Tap to light the diyas and open the invitation">
+          <video class="op-video" id="gateVideo" muted playsinline preload="auto" poster="./public/assets/opening-v2-first.webp" src="./public/assets/opening-v2.mp4"></video>
+          <img class="op-end" id="gateLast" src="./public/assets/opening-v2-last.webp" alt="">
+          <img class="op-still" id="gateFirst" src="./public/assets/opening-v2-first.webp" alt="">
+          <canvas class="ks-fw" id="gateFw"></canvas>
+          <div class="ks-words ink-light ks-later" id="gateWords" lang="en">
+            <p class="ks-pre" data-i18n="welcome">Welcome to the wedding of</p>
+            <div class="ks-names">
+              <p class="ks-name" data-i18n="signoffHer">Tanya</p>
+              <p class="ks-amp" data-i18n="amp">&amp;</p>
+              <p class="ks-name" data-i18n="signoffHim">Vikram</p>
+            </div>
+            <span class="ks-rule"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></span>
+            <p class="ks-date" data-i18n="city">Ayodhya</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="hint tone-dark" id="hint" aria-hidden="true" lang="en" data-i18n="hint">Tap to light the diyas</p>
+    </div>
+
+    <!-- Main Mobile-Only Column (390px design, max-width 430px centered) -->
+    <main class="col" id="main">
+    <!-- 2. Hero -->
+    <header class="hero custom" id="hero">
+      <div class="ks-hero" id="ksHero">
+        <div class="ks-fill" aria-hidden="true"></div>
+        <div class="ks-mirror top" id="ksMirrorTop" aria-hidden="true" data-bg="url('./public/assets/opening-v2-first.webp')"></div>
+        <div class="ks-mirror bottom" id="ksMirrorBot" aria-hidden="true" data-bg="url('./public/assets/opening-v2-first.webp')"></div>
+        <div class="ks-box" id="ksBox">
+          <img class="ks-art" src="./public/assets/opening-v2-last.webp" alt="Ayodhya Deepotsav wedding backdrop" decoding="async">
+          <div class="ks-glints" id="ksGlints" aria-hidden="true"></div>
+          <canvas class="ks-fw" id="ksFw" aria-hidden="true"></canvas>
+          <div class="ks-words ink-light" id="ksWords" lang="en">
+            <p class="ks-pre" data-i18n="welcome">Welcome to the wedding of</p>
+            <div class="ks-names">
+              <p class="ks-name" data-i18n="signoffHer">Tanya</p>
+              <p class="ks-amp" data-i18n="amp">&amp;</p>
+              <p class="ks-name" data-i18n="signoffHim">Vikram</p>
+            </div>
+            <span class="ks-rule"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></span>
+            <p class="ks-date" data-i18n="city">Ayodhya</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. Scroll Cue -->
+    <a class="down" href="#paper" id="down" lang="en">
+      <span data-i18n="scrollDown">Scroll down</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg>
+    </a>
+
+    <div class="paper" id="paper">
+      <!-- 4. The Date (Scratch Cards) -->
+      <section class="sec" id="date">
+        <h2 class="h reveal" lang="en" data-i18n="dateHeading">The Date</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <p class="sparkle-line reveal" lang="en"><b aria-hidden="true">✦</b><span data-i18n="scratchLine">Scratch to reveal the date</span><b aria-hidden="true">✦</b></p>
+        <div class="date-group">
+          <div class="cards">
+            <div class="card">
+              <button class="foil" type="button" aria-label="Day: 14">
+                <span class="val" lang="en" aria-hidden="true">14</span>
+                <canvas aria-hidden="true" width="105" height="126"></canvas>
+              </button>
+              <span class="caps" lang="en" data-i18n="dayLabel">Day</span>
+            </div>
+            <div class="card">
+              <button class="foil" type="button" aria-label="Month: February">
+                <span class="val word" lang="en" aria-hidden="true" data-i18n="monthVal">February</span>
+                <canvas aria-hidden="true" width="105" height="126"></canvas>
+              </button>
+              <span class="caps" lang="en" data-i18n="monthLabel">Month</span>
+            </div>
+            <div class="card">
+              <button class="foil" type="button" aria-label="Year: 2027">
+                <span class="val" lang="en" aria-hidden="true">2027</span>
+                <canvas aria-hidden="true" width="105" height="126"></canvas>
+              </button>
+              <span class="caps" lang="en" data-i18n="yearLabel">Year</span>
+            </div>
+          </div>
+          <div class="when-wrap hide" id="whenLine">
+            <p class="when-line" lang="en">
+              <span data-i18n="whenLine">Sunday, at 7:00 pm</span><br>
+              <span class="soft" data-i18n="whenPlace">By the Saryu, with dinner after the pheras</span><br>
+              <button class="textbtn" type="button" data-cal="2" lang="en" data-i18n="addCal">Add to calendar</button>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Formal Invitation -->
+      <section class="sec" id="invitation">
+        <div class="arch-card reveal" id="archCard">
+          <svg class="arch-top" aria-hidden="true" viewBox="0 0 340 299" width="340" height="299" preserveAspectRatio="none">
+            <path class="arch-line" d="M6.00 299.00A37.81 37.81 0 0 1 8.37 254.58A35.06 35.06 0 0 1 16.11 214.06A36.53 36.53 0 0 1 32.32 174.26A36.17 36.17 0 0 1 57.85 140.22A35.66 35.66 0 0 1 89.50 112.70A35.79 35.79 0 0 1 122.62 86.69A36.26 36.26 0 0 1 151.65 55.43A35.43 35.43 0 0 1 170.00 18.00A35.43 35.43 0 0 1 188.35 55.43A36.26 36.26 0 0 1 217.38 86.69A35.79 35.79 0 0 1 250.50 112.70A35.66 35.66 0 0 1 282.15 140.22A36.17 36.17 0 0 1 307.68 174.26A36.53 36.53 0 0 1 323.89 214.06A35.06 35.06 0 0 1 331.63 254.58A37.81 37.81 0 0 1 334.00 299.00"></path>
+            <path class="arch-gold" d="M13.50 299.00A36.20 36.20 0 0 1 15.76 256.48A33.56 33.56 0 0 1 23.14 217.69A34.95 34.95 0 0 1 38.62 179.59A33.38 33.38 0 0 1 61.99 148.04A35.28 35.28 0 0 1 93.18 120.66A34.20 34.20 0 0 1 124.79 95.76A34.66 34.66 0 0 1 152.48 65.83A33.90 33.90 0 0 1 170.00 30.00A33.90 33.90 0 0 1 187.52 65.83A34.66 34.66 0 0 1 215.21 95.76A34.20 34.20 0 0 1 246.82 120.66A35.28 35.28 0 0 1 278.01 148.04A33.38 33.38 0 0 1 301.38 179.59A34.95 34.95 0 0 1 316.86 217.69A33.56 33.56 0 0 1 324.24 256.48A36.20 36.20 0 0 1 326.50 299.00"></path>
+            <path class="arch-bud" d="M170 1c3.4 4.2 4 8 0 12.5-4-4.5-3.4-8.3 0-12.5Z"></path>
+          </svg>
+          <i class="pillar l" aria-hidden="true"></i>
+          <i class="pillar r" aria-hidden="true"></i>
+          <div class="arch-in">
+            <img class="inv-blessing" src="./public/assets/blessing.webp" alt="Ram Darbar blessing" width="900" height="1176" loading="lazy" decoding="async">
+            <p class="om" dir="auto"><span>॥ जय सियाराम ॥</span></p>
+            <div class="sec-orn small"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+            <img class="inv-logo" src="./public/assets/logo-seal.png" alt="Tanya &amp; Vikram seal" width="400" height="400" loading="lazy" decoding="async">
+            <div class="inv">
+              <p class="inv-lede" lang="en" data-i18n="invLede">With the blessings of our elders, you are invited to the wedding of</p>
+              <p class="name wrap" lang="en" data-i18n="herFull">Tanya Sharma</p>
+              <p class="caps inv-of-k" lang="en" data-i18n="daughterOf">Daughter of</p>
+              <p class="parents" lang="en" data-i18n="herParents">Smt.&nbsp;Anjali&nbsp;&amp; Shri&nbsp;Rajeev Sharma</p>
+              <p class="with" lang="en" data-i18n="withWord">with</p>
+              <p class="name wrap" lang="en" data-i18n="himFull">Vikram Mehra</p>
+              <p class="caps inv-of-k" lang="en" data-i18n="sonOf">Son of</p>
+              <p class="parents" lang="en" data-i18n="himParents">Smt.&nbsp;Kavita&nbsp;&amp; Shri&nbsp;Sunil Mehra</p>
+              <p class="inv-when" lang="en" data-i18n="invWhen">Sunday, 14 February 2027</p>
+              <p class="inv-place" lang="en" data-i18n="invPlace">The Riverside Haveli, Ayodhya</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Our Story -->
+      <section class="sec" id="story">
+        <h2 class="h reveal" lang="en" data-i18n="storyHeading">Our story</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <p class="story reveal" lang="en" data-i18n="storyBody">We met at a friend's Holi in Indore, both trying to stay out of the colour. Five years, one long year apart and many plates of poha later, we are getting married.</p>
+        <ol class="story-line">
+          <li class="reveal"><span class="sl-when" lang="en" data-i18n="story1When">Holi 2021</span><span class="sl-what" lang="en" data-i18n="story1What">Two people hiding from the colour, together</span></li>
+          <li class="reveal"><span class="sl-when" lang="en" data-i18n="story2When">2023</span><span class="sl-what" lang="en" data-i18n="story2What">Indore and Bengaluru, one long call a night</span></li>
+          <li class="reveal"><span class="sl-when" lang="en" data-i18n="story3When">Diwali 2025</span><span class="sl-what" lang="en" data-i18n="story3What">Both families said yes over one plate of mithai</span></li>
+        </ol>
+      </section>
+
+      <!-- 7. Photo Gallery -->
+      <section class="sec" id="photos">
+        <h2 class="h reveal" lang="en" data-i18n="photosHeading">Us, so far</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <div class="photos" role="list">
+          <figure class="ph" role="listitem">
+            <div class="frame"><img src="./public/assets/photo-1.webp" alt="Tanya &amp; Vikram: Our first portrait together" loading="lazy" decoding="async"></div>
+            <figcaption lang="en" data-i18n="cap1">Our first portrait together</figcaption>
+          </figure>
+          <figure class="ph" role="listitem">
+            <div class="frame"><img src="./public/assets/photo-2.webp" alt="Tanya &amp; Vikram: In the garden at home" loading="lazy" decoding="async"></div>
+            <figcaption lang="en" data-i18n="cap2">In the garden at home</figcaption>
+          </figure>
+          <figure class="ph" role="listitem">
+            <div class="frame"><img src="./public/assets/photo-3.webp" alt="Tanya &amp; Vikram: The look he gives her" loading="lazy" decoding="async"></div>
+            <figcaption lang="en" data-i18n="cap3">The look he gives her</figcaption>
+          </figure>
+          <figure class="ph" role="listitem">
+            <div class="frame"><img src="./public/assets/photo-4.webp" alt="Tanya &amp; Vikram: Under the bougainvillea" loading="lazy" decoding="async"></div>
+            <figcaption lang="en" data-i18n="cap4">Under the bougainvillea</figcaption>
+          </figure>
+          <figure class="ph" role="listitem">
+            <div class="frame"><img src="./public/assets/photo-5.webp" alt="Tanya &amp; Vikram: For Dadi's album" loading="lazy" decoding="async"></div>
+            <figcaption lang="en" data-i18n="cap5">For Dadi's album</figcaption>
+          </figure>
+          <figure class="ph" role="listitem">
+            <div class="frame"><img src="./public/assets/photo-6.webp" alt="Tanya &amp; Vikram: By the fountain" loading="lazy" decoding="async"></div>
+            <figcaption lang="en" data-i18n="cap6">By the fountain</figcaption>
+          </figure>
+        </div>
+        <p class="swipe" lang="en" data-i18n="swipe">Swipe to see more</p>
+      </section>
+
+      <!-- 8. The Celebrations -->
+      <section class="sec" id="celebrations">
+        <h2 class="h reveal" lang="en" data-i18n="celHeading">The celebrations</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <div class="timeline">
+          <article class="tl" style="--mood:#9cc77a">
+            <img class="art reveal" src="./public/assets/fn-mehendi.webp" alt="Mehendi illustration" width="640" height="640" loading="lazy" decoding="async">
+            <div class="txt reveal">
+              <span class="caps" lang="en">Fri, 12 Feb</span>
+              <span class="time" lang="en">5:00 pm</span>
+              <span class="nm" lang="en">Mehendi<small lang="hi">मेहंदी</small></span>
+              <span class="place" lang="en">The haveli courtyard</span>
+              <button class="textbtn" type="button" data-cal="0" lang="en" data-i18n="addCal">Add to calendar</button>
+            </div>
+          </article>
+          <article class="tl" style="--mood:#e59aae">
+            <img class="art reveal" src="./public/assets/fn-sangeet.webp" alt="Sangeet illustration" width="640" height="640" loading="lazy" decoding="async">
+            <div class="txt reveal">
+              <span class="caps" lang="en">Sat, 13 Feb</span>
+              <span class="time" lang="en">7:30 pm</span>
+              <span class="nm" lang="en">Sangeet<small lang="hi">संगीत</small></span>
+              <span class="place" lang="en">The terrace, under the lanterns</span>
+              <button class="textbtn" type="button" data-cal="1" lang="en" data-i18n="addCal">Add to calendar</button>
+            </div>
+          </article>
+          <article class="tl" style="--mood:#f0963a">
+            <img class="art reveal" src="./public/assets/fn-wedding.webp" alt="Wedding illustration" width="640" height="640" loading="lazy" decoding="async">
+            <div class="txt reveal">
+              <span class="caps" lang="en">Sun, 14 Feb</span>
+              <span class="time" lang="en">7:00 pm</span>
+              <span class="nm" lang="en">Wedding<small lang="hi">विवाह</small></span>
+              <span class="place" lang="en">By the Saryu, with dinner after the pheras</span>
+              <button class="textbtn" type="button" data-cal="2" lang="en" data-i18n="addCal">Add to calendar</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 9. Countdown & Deepotsav Diyas -->
+      <section class="sec" id="countdown">
+        <h2 class="h reveal" lang="en" data-i18n="countHeading">The celebration begins</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <div class="count reveal" id="count" role="timer" aria-live="off">
+          <div class="u"><b id="cdDays">00</b><span lang="en" data-i18n="days">Days</span></div>
+          <span class="colon" aria-hidden="true">:</span>
+          <div class="u"><b id="cdHours">00</b><span lang="en" data-i18n="hours">Hours</span></div>
+          <span class="colon" aria-hidden="true">:</span>
+          <div class="u"><b id="cdMins">00</b><span lang="en" data-i18n="minutes">Minutes</span></div>
+          <span class="colon" aria-hidden="true">:</span>
+          <div class="u"><b id="cdSecs">00</b><span lang="en" data-i18n="seconds">Seconds</span></div>
+        </div>
+        <p class="count-to reveal" id="countTo" lang="en" data-i18n="countTo">until the Mehendi, on Friday, 12 February</p>
+        <div class="dp-row" id="dpRow" aria-hidden="true"></div>
+      </section>
+
+      <!-- 10. Location -->
+      <section class="sec" id="venue">
+        <h2 class="h reveal" lang="en" data-i18n="locHeading">Location</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <p class="city reveal" lang="en" data-i18n="locCity">Ayodhya</p>
+        <p class="venue-name reveal" lang="en" data-i18n="locName">The Riverside Haveli</p>
+        <p class="venue-addr reveal" lang="en" data-i18n="locAddr">By the Saryu, near Ram ki Paidi, Ayodhya, Uttar Pradesh</p>
+        <img class="venue-art reveal" src="./public/assets/venue.webp" alt="The Riverside Haveli by the Saryu" width="1080" height="720" loading="lazy" decoding="async">
+        <div class="map reveal" id="mapBox">
+          <button class="map-load" id="mapLoad" type="button" lang="en" data-i18n="showMap">Show the map</button>
+        </div>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ram+ki+Paidi+Ayodhya" target="_blank" rel="noopener" lang="en" data-i18n="openMaps">Open in Google Maps</a>
+      </section>
+
+      <!-- 11. Getting There & Stay -->
+      <section class="sec" id="travel">
+        <h2 class="h reveal" lang="en" data-i18n="travelHeading">Getting there</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <ul class="travel" lang="en">
+          <li class="reveal" data-i18n="travel1">Ayodhya airport (AYJ) is 25 minutes away. We'll meet every flight on the 12th.</li>
+          <li class="reveal" data-i18n="travel2">Ayodhya Dham Junction railway station is 10 minutes away.</li>
+        </ul>
+        <h3 class="h3 reveal" lang="en" data-i18n="stayHeading">Where to stay</h3>
+        <ul class="travel" lang="en">
+          <li class="reveal"><b data-i18n="stayName">The haveli's family wing</b><br><span data-i18n="stayNote">Rooms are held for family from the 12th to the 15th.</span></li>
+        </ul>
+      </section>
+
+      <!-- 12. Dress Code -->
+      <section class="sec" id="dress">
+        <h2 class="h reveal" lang="en" data-i18n="dressHeading">Dress code</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <p class="lede reveal" lang="en" data-i18n="dressLede">A colour for each function, if you'd like a hint.</p>
+        <img class="dress-art reveal" src="./public/assets/dress.webp" alt="Traditional attire palette" width="1080" height="720" loading="lazy" decoding="async">
+        <div class="dress-list">
+          <div class="dress reveal">
+            <span class="nm" lang="en">Mehendi<small lang="hi">मेहंदी</small></span>
+            <span class="dots" aria-hidden="true"><i style="background:#4f7a3a"></i><i style="background:#e9a3a8"></i><i style="background:#f4e3c3"></i></span>
+            <p lang="en" data-i18n="dress1">Greens and soft pinks</p>
+          </div>
+          <div class="dress reveal">
+            <span class="nm" lang="en">Sangeet<small lang="hi">संगीत</small></span>
+            <span class="dots" aria-hidden="true"><i style="background:#3b2a6b"></i><i style="background:#a3122f"></i><i style="background:#c9a24a"></i></span>
+            <p lang="en" data-i18n="dress2">Jewel tones and sparkle</p>
+          </div>
+          <div class="dress reveal">
+            <span class="nm" lang="en">Wedding<small lang="hi">विवाह</small></span>
+            <span class="dots" aria-hidden="true"><i style="background:#a3122f"></i><i style="background:#e88b1e"></i><i style="background:#f6ecd6"></i></span>
+            <p lang="en" data-i18n="dress3">Traditional Indian, in any colour you love</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 13. Our Families -->
+      <section class="sec" id="family">
+        <h2 class="h reveal" lang="en" data-i18n="famHeading">Our families</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <div class="fam-tree">
+          <div class="fam reveal">
+            <p class="caps" lang="en" data-i18n="famBless">With the blessings of</p>
+            <p class="fam-name" lang="en" data-i18n="famBless1">Late&nbsp;Smt. Kamla Devi&nbsp;&amp; Shri&nbsp;Ram Prasad Sharma</p>
+            <p class="fam-name" lang="en" data-i18n="famBless2">Smt.&nbsp;Shanti&nbsp;&amp; Shri&nbsp;Om Prakash Mehra</p>
+          </div>
+          <div class="fam reveal">
+            <p class="caps" lang="en" data-i18n="famEager">Eager to see you</p>
+            <p class="fam-name" lang="en" data-i18n="famEager1">The Sharma family, Indore</p>
+            <p class="fam-name" lang="en" data-i18n="famEager2">The Mehra family, Lucknow</p>
+          </div>
+          <div class="fam reveal">
+            <p class="caps" lang="en" data-i18n="famWait">Waiting to welcome you</p>
+            <p class="fam-name" lang="en" data-i18n="famWait1">Rahul, Neha, Karan and Pooja</p>
+          </div>
+          <div class="fam reveal kids">
+            <p class="caps" lang="en" data-i18n="famKidsHead">Don't you dare miss it</p>
+            <p class="kids-line" lang="en" data-i18n="famKidsLine">Aarav and Myra say: you must come to the wedding!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 14. Our Song -->
+      <section class="sec" id="song">
+        <h2 class="h reveal" lang="en" data-i18n="songHeading">Our song</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <div class="song-card reveal" id="songBox">
+          <div class="sc-cover" id="songCover">
+            <img src="./public/assets/photo-1.webp" alt="Kasoor — Prateek Kuhad" loading="lazy" decoding="async">
+          </div>
+          <div class="sc-row">
+            <div class="sc-meta">
+              <p class="sc-title" lang="en" data-i18n="songTitle">Kasoor</p>
+              <p class="sc-artist">Prateek Kuhad</p>
+            </div>
+            <svg class="sc-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3 4.6 13a4.7 4.7 0 0 1 6.6-6.7l.8.8.8-.8a4.7 4.7 0 0 1 6.6 6.7Z" fill="currentColor"></path></svg>
+          </div>
+          <div class="sc-player" id="songPlayer">
+            <div class="sc-bar" aria-hidden="true"><i></i></div>
+            <div class="sc-controls">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6v12M18 6.5v11L9.5 12Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+              <button class="sc-play" type="button" id="songLoad" aria-label="Play our song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"></path></svg></button>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6v12M6 6.5v11l8.5-5.5Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+            </div>
+          </div>
+        </div>
+        <p class="sc-from reveal" lang="en" data-i18n="songFrom">Plays on Spotify</p>
+      </section>
+
+      <!-- 15. RSVP -->
+      <section class="sec" id="rsvp">
+        <h2 class="h reveal" lang="en" data-i18n="rsvpHeading">Will you join us?</h2>
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <p class="lede reveal" lang="en" data-i18n="rsvpLede">Please let us know how many of you are coming to each function, by 20 January.</p>
+        <form class="rsvp" id="rsvpForm" lang="en" novalidate>
+          <label class="field-label" for="rsvpFamily" data-i18n="rsvpNameLabel">Your name</label>
+          <input class="field" id="rsvpFamily" name="family" autocomplete="name" placeholder="e.g. Shreya Sharma" aria-describedby="rsvpNeed">
+          <p class="rsvp-need" id="rsvpNeed" hidden data-i18n="rsvpNeed">Add your name, so they know who's coming.</p>
+          <div class="rows">
+            <div class="row">
+              <span class="row-name"><b lang="en">Mehendi</b><span>Fri, 12 Feb</span></span>
+              <span class="stepper">
+                <button class="step" type="button" data-step="-1" data-row="0" aria-label="One fewer for Mehendi"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+                <output id="cnt0" aria-live="polite">1</output>
+                <button class="step" type="button" data-step="1" data-row="0" aria-label="One more for Mehendi"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+              </span>
+            </div>
+            <div class="row">
+              <span class="row-name"><b lang="en">Sangeet</b><span>Sat, 13 Feb</span></span>
+              <span class="stepper">
+                <button class="step" type="button" data-step="-1" data-row="1" aria-label="One fewer for Sangeet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+                <output id="cnt1" aria-live="polite">1</output>
+                <button class="step" type="button" data-step="1" data-row="1" aria-label="One more for Sangeet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+              </span>
+            </div>
+            <div class="row">
+              <span class="row-name"><b lang="en">Wedding</b><span>Sun, 14 Feb</span></span>
+              <span class="stepper">
+                <button class="step" type="button" data-step="-1" data-row="2" aria-label="One fewer for Wedding"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+                <output id="cnt2" aria-live="polite">1</output>
+                <button class="step" type="button" data-step="1" data-row="2" aria-label="One more for Wedding"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+              </span>
+            </div>
+          </div>
+          <button class="btn" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.1 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.3Z"></path></svg>
+            <span data-i18n="rsvpSend">Send on WhatsApp</span>
+          </button>
+          <p class="rsvp-note" id="rsvpNote" data-i18n="rsvpNote">This opens WhatsApp with your reply written out. Nothing is sent until you press send.</p>
+        </form>
+      </section>
+
+      <!-- 16. Sign-off Footer -->
+      <footer class="signoff">
+        <div class="sec-orn"><img class="divider-art" src="./public/assets/divider.webp" alt="" aria-hidden="true"></div>
+        <p class="so-text" lang="en"><span data-i18n="signoffText">With love, the Sharma and Mehra families</span></p>
+        <img class="so-logo" src="./public/assets/logo-seal.png" alt="Tanya &amp; Vikram seal" width="400" height="400" loading="lazy" decoding="async">
+        <p class="so-names" lang="en">
+          <span data-i18n="signoffHer">Tanya</span>
+          <span class="so-amp" data-i18n="amp">&amp;</span>
+          <span data-i18n="signoffHim">Vikram</span>
+        </p>
+        <a class="made" href="https://saath.studio/" target="_blank" rel="noopener">
+          <span lang="en" data-i18n="madeWith">Invite made with</span>
+          <img src="./public/assets/mark.svg" alt="" width="16" height="16">saath.studio
+        </a>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Floating Controls -->
+  <div class="controls away" id="controls">
+    <button class="sound" id="soundBtn" type="button" aria-pressed="false" aria-label="Play music">
+      <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"></path></svg>
+      <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 5.5h3v13h-3zM13.5 5.5h3v13h-3z" fill="currentColor"></path></svg>
+    </button>
+  </div>
+  </div>
+
+  <audio id="music" preload="none" loop src="./public/assets/theme.mp3"></audio>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

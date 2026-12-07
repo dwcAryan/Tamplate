@@ -17,6 +17,14 @@ An opulent, royal Indian wedding digital invitation featuring:
 
 👉 **Launch Template**: Open [`wedding-royale/index.html`](./wedding-royale/index.html) in any modern web browser.
 
+### 2. [Deepotsav Ayodhya Wedding Invitation](./deepotsav-invite/)
+A mobile-only (`390px`, centered `412×844` frame on desktop) Ayodhya Deepotsav wedding invitation featuring:
+- **Interactive Diya-Lighting Opening**: Tap-to-light `opening-v2.mp4` video with canvas fireworks & glints.
+- **Scratch-to-Reveal Date Cards**: Interactive foil scratch canvases + `.ics` calendar export.
+- **Ram Darbar Arch & Deepotsav Diya Arc**: Scalloped arch invitation, 13 flickering SVG diyas, swipeable gallery, Spotify song card, map & WhatsApp RSVP.
+
+👉 **Launch Template**: Open [`deepotsav-invite/index.html`](./deepotsav-invite/index.html) in any modern web browser.
+
 ---
 
 ## 🚀 How to Add a New Template

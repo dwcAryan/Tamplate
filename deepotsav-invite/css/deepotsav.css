@@ -1,0 +1,62 @@
+/* Deepotsav (Ayodhya): curved row of 13 clay diyas under the countdown */
+.dp-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+.dp-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: clamp(2px, 1vw, 6px);
+  margin: 26px auto 4px;
+  max-width: 360px;
+  height: 46px;
+  pointer-events: none;
+}
+.dp {
+  position: relative;
+  width: 24px;
+  height: 34px;
+  flex: none;
+  translate: 0 calc(-1 * var(--y));
+}
+.dp svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.dp-flame, .dp-glow {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  transition: opacity 420ms ease-out, scale 420ms ease-out;
+  scale: 0.4;
+}
+.dp.lit .dp-flame {
+  opacity: 1;
+  scale: 1;
+  animation: dp-flicker 1.6s ease-in-out var(--d) infinite alternate;
+}
+.dp.lit .dp-glow {
+  opacity: 1;
+  scale: 1;
+  transform-origin: 50% 50%;
+  animation: dp-glow 2.2s ease-in-out var(--d) infinite alternate;
+}
+
+@keyframes dp-flicker {
+  0% { transform: scale(1, 1) skewX(-3deg); }
+  45% { transform: scale(0.9, 1.1) skewX(3deg); }
+  100% { transform: scale(1.05, 0.94) skewX(-1deg); }
+}
+@keyframes dp-glow {
+  from { opacity: 0.75; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dp.lit .dp-flame, .dp.lit .dp-glow { animation: none; }
+}
